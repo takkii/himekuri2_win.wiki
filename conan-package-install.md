@@ -1,10 +1,10 @@
 ### visual studio 2019 env
 
 ```markdown
-1. Python3 (windows) 環境構築後 | 
+1. Python3 (windows) 環境構築後
 pip3 install conan
 
-2. Visual Studio 2019 拡張機能 install
+2. ※ Visual Studio 2019 拡張機能 conan install
 
 3. git clone git@github.com:takkii/himekuri2_win.git
 
