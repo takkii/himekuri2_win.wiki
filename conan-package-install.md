@@ -14,6 +14,16 @@ pip3 install conan
 
 6. conan install ..
 
+or
+
+pip3 install conan
+
+conan install .
+
+conan remove boost
+
+※ 1.73.0を消す
+
 7. cp ./conanbuildinfo.props ../conanbuildinfo.props 
 
 8. Visual Studio 2019でboostを含んだプロジェクト(himekuri2_win)をビルドする。
