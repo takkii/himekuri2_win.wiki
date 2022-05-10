@@ -25,6 +25,8 @@ conan remove boost
 
 ※ 1.73.0を消す
 
+# 共通
+
 7. cp ./conanbuildinfo.props ../conanbuildinfo.props 
 
 8. Visual Studio 2019でboostを含んだプロジェクト(himekuri2_win)をビルドする。
