@@ -1,8 +1,7 @@
 ### visual studio env
 
 ```markdown
-# visual studio 2019
-1. Python3 (windows) 環境構築後
+# 環境構築後
 pip3 install conan
 
 2. ※ Visual Studio 2019 拡張機能 conan install
@@ -12,6 +11,8 @@ pip3 install conan
 4. cd GitHub/himekuri2_win/himekuri2_win
 
 5. mkdir build && cd build
+
+# visual studio 2019
 
 6. conan install ..
 
