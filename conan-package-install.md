@@ -1,6 +1,7 @@
-### visual studio 2019 env
+### visual studio env
 
 ```markdown
+# visual studio 2019
 1. Python3 (windows) 環境構築後
 pip3 install conan
 
@@ -14,7 +15,7 @@ pip3 install conan
 
 6. conan install ..
 
-or
+# visual studio 2022
 
 pip3 install conan
 
